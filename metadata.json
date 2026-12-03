@@ -1,0 +1,6 @@
+{
+  "name": "波粒二象性 · 双缝干涉实验",
+  "description": "交互式量子物理双缝干涉实验台：实时演绎单光子波粒二象性、惠更斯波前干涉与路径观测引起的波函数坍缩。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
